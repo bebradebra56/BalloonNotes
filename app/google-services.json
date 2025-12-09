@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "680885313152",
+    "project_id": "balloonnotes-85dc1",
+    "storage_bucket": "balloonnotes-85dc1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680885313152:android:0312c1ba6d40b53fd1d065",
+        "android_client_info": {
+          "package_name": "com.baloosof.notesap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnP65UCohNXkTAINYgPmQfeGp6TH1-tWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
