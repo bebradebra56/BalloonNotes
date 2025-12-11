@@ -3,8 +3,8 @@ package com.baloosof.notesap.groerkpofek.domain.model
 import com.google.gson.annotations.SerializedName
 
 
-private const val BALLOON_NOTES_A = "com.baloosof.notesap"
-private const val BALLOON_NOTES_B = "balloonnotes-85dc1"
+private const val BALLOON_NOTES_A = "com.baloosof.notsofcluapp"
+private const val BALLOON_NOTES_B = "balloonnotes-5b8bb"
 data class BalloonNotesParam (
     @SerializedName("af_id")
     val balloonNotesAfId: String,

@@ -50,7 +50,7 @@ interface BalloonNotesAppsApi {
 }
 
 private const val BALLOON_NOTES_APP_DEV = "58sCvdw2tXvziByoHaq8Ae"
-private const val BALLOON_NOTES_LIN = "com.baloosof.notesap"
+private const val BALLOON_NOTES_LIN = "com.baloosof.notsofcluapp"
 
 class BalloonNotesApplication : Application() {
 
@@ -195,7 +195,7 @@ class BalloonNotesApplication : Application() {
 
     private fun balloonNotesStartConversionTimeout() {
         balloonNotesConversionTimeoutJob = CoroutineScope(Dispatchers.Main).launch {
-            delay(30000)
+            delay(35000)
             if (!balloonNotesIsResumed) {
                 Log.d(BALLOON_NOTES_MAIN_TAG, "TIMEOUT: No conversion data received in 30s")
                 balloonNotesResume(BalloonNotesAppsFlyerState.BalloonNotesError)
